@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Craft – 3D Štampa / 3D Nyomtatás</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #222;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px 0;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    section {
+      margin-bottom: 50px;
+    }
+    h2 {
+      border-left: 5px solid #111;
+      padding-left: 10px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+    .lang {
+      margin-top: 15px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>3D Craft</h1>
+  <p>Profesionalna 3D štampa / Professzionális 3D nyomtatás</p>
+</header>
+
+<nav>
+  <a href="#about">O nama / Rólunk</a>
+  <a href="#services">Usluge / Szolgáltatások</a>
+  <a href="#contact">Kontakt</a>
+</nav>
+
+<div class="container">
+
+  <section id="about">
+    <h2>O nama / Rólunk</h2>
+    <p>
+      <strong>SRP:</strong> 3D Craft je firma specijalizovana za kvalitetnu i preciznu 3D štampu. Bavimo se izradom prototipova, funkcionalnih delova i unikatnih proizvoda po želji klijenata.
+    </p>
+    <p>
+      <strong>HU:</strong> A 3D Craft precíz és minőségi 3D nyomtatással foglalkozik. Prototípusokat, funkcionális alkatrészeket és egyedi termékeket készítünk ügyfeleink igényei szerint.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Galerija / Galéria</h2>
+    <div class="cards">
+      <div class="card"><img src="slika1.jpg" alt="3D print 1" style="width:100%; border-radius:6px;"></div>
+      <div class="card"><img src="slika2.jpg" alt="3D print 2" style="width:100%; border-radius:6px;"></div>
+      <div class="card"><img src="slika3.jpg" alt="3D print 3" style="width:100%; border-radius:6px;"></div>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2>Usluge / Szolgáltatások</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>3D Štampa</h3>
+        <p><strong>SRP:</strong> 3D štampa visoke preciznosti.</p>
+        <p><strong>HU:</strong> Nagy pontosságú 3D nyomtatás.</p>
+      </div>
+      <div class="card">
+        <h3>Prototipi</h3>
+        <p><strong>SRP:</strong> Brza izrada prototipova za testiranje.</p>
+        <p><strong>HU:</strong> Gyors prototípus-készítés teszteléshez.</p>
+      </div>
+      <div class="card">
+        <h3>Izrada po meri</h3>
+        <p><strong>SRP:</strong> Delovi i proizvodi po crtežu ili ideji.</p>
+        <p><strong>HU:</strong> Alkatrészek és termékek rajz vagy ötlet alapján.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Kontakt</h2>
+    <p><strong>Telefon:</strong> 063 8798089</p>
+    <p><strong>Email:</strong> iggorr252@gmail.com</p>
+    <p><strong>Facebook:</strong> 3D-Craft</p>
+
+    <div class="cards">
+      <div class="card" style="text-align:center;">
+        <h3>Pozovi odmah</h3>
+        <a href="tel:+381638798089" style="display:inline-block; margin:10px; padding:12px 20px; background:#111; color:#fff; text-decoration:none; border-radius:6px;">📞 Pozovi (SRP)</a><br>
+        <a href="tel:+381638798089" style="display:inline-block; margin:10px; padding:12px 20px; background:#444; color:#fff; text-decoration:none; border-radius:6px;">📞 Hívás (HU)</a>
+      </div>
+      <div class="card" style="text-align:center;">
+        <h3>Pošalji email</h3>
+        <a href="mailto:iggorr252@gmail.com" style="display:inline-block; margin:10px; padding:12px 20px; background:#111; color:#fff; text-decoration:none; border-radius:6px;">✉️ Pošalji email (SRP)</a><br>
+        <a href="mailto:iggorr252@gmail.com" style="display:inline-block; margin:10px; padding:12px 20px; background:#444; color:#fff; text-decoration:none; border-radius:6px;">✉️ Email küldése (HU)</a>
+      </div>
+    </div>
+
+    <div class="lang">
+      <p><strong>SRP:</strong> Kontaktirajte nas jednim klikom.</p>
+      <p><strong>HU:</strong> Vegye fel velünk a kapcsolatot egy kattintással.</p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 3D Craft – Sva prava zadržana / Minden jog fenntartva</p>
+</footer>
+
+</body>
+</html>
